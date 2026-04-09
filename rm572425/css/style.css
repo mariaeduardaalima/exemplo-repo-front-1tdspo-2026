@@ -1,6 +1,6 @@
 
 body{
-    background-color: #470737;
+    background-color: #9e4487;
     color:#fbaedf;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
@@ -19,11 +19,23 @@ main{
 }
 
 #cabecalho{
-    background-color: #98497b;
-    color: #581938;
+    background-color: #cd0985;
+    color: #330e21;
 }
- .menu{
-    background-color:#5c1542;
-    color: #66153e;
+ #menu ul{
+    list-style: none; 
  }
 
+#menu ul li{
+    display: inline;
+    width: 20px;
+
+   
+}
+
+main {
+    background-color: #50153a;
+    color: #982655;
+    padding: 20px;
+    margin-bottom: 20px;
+}
